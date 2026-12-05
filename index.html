@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рулетка Кейсов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Что выпадет? (Rust)</h1>
+
+        <div class="roulette-wrapper">
+            <div class="roulette" id="roulette"></div>
+            <div class="pointer"></div>
+        </div>
+
+        <div class="controls">
+            <button id="openBtn" class="open-btn">OPEN CASE</button>
+            <div class="balance">Баланс: <span id="balance">1000</span> ₽</div>
+        </div>
+
+        <div class="inventory">
+            <h2>История выпадения:</h2>
+            <div id="inventory" class="inventory-grid"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

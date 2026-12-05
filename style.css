@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1e1e2f 0%, #2a2a40 100%);
+    min-height: 100vh;
+    color: #fff;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-width: 1100px;
+    width: 100%;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+    background: linear-gradient(90deg, #ff6b6b, #feca57, #48dbfb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.roulette-wrapper {
+    position: relative;
+    width: 100%;
+    height: 180px;
+    background: #14141f;
+    border: 3px solid #333;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.roulette {
+    display: flex;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    will-change: transform;
+}
+
+.item {
+    min-width: 150px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-right: 2px solid #14141f;
+    transition: background 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: currentColor;
+}
+
+.item-icon {
+    font-size: 3rem;
+    margin-bottom: 8px;
+}
+
+.item-name {
+    font-size: 0.8rem;
+    text-align: center;
+    opacity: 0.9;
+    font-weight: 600;
+}
+
+.item-price {
+    font-size: 0.75rem;
+    margin-top: 4px;
+    opacity: 0.7;
+}
+
+/* Цвета редкостей */
+.rarity-common    { background: rgba(176, 195, 217, 0.15); color: #b0c3d9; }
+.rarity-uncommon  { background: rgba(94, 152, 217, 0.15); color: #5e98d9; }
+.rarity-rare      { background: rgba(75, 105, 255, 0.15); color: #4b69ff; }
+.rarity-epic      { background: rgba(136, 71, 255, 0.15); color: #8847ff; }
+.rarity-legendary { background: rgba(211, 44, 230, 0.15); color: #d32ce6; }
+.rarity-mythical  { background: rgba(235, 75, 75, 0.15); color: #eb4b4b; }
+.rarity-gold      { background: rgba(255, 215, 0, 0.15); color: #ffd700; }
+
+.pointer {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(to bottom, #ffd700, #ff6b6b);
+    z-index: 10;
+    box-shadow: 0 0 15px #ffd700;
+}
+
+.pointer::before,
+.pointer::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 8px solid transparent;
+}
+
+.pointer::before {
+    top: -8px;
+    border-top-color: #ffd700;
+}
+
+.pointer::after {
+    bottom: -8px;
+    border-bottom-color: #ffd700;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.open-btn {
+    padding: 18px 50px;
+    font-size: 1.2rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #fff;
+    background: linear-gradient(135deg, #ff6b6b, #d32ce6);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(255, 107, 107, 0.4);
+    text-transform: uppercase;
+}
+
+.open-btn:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(255, 107, 107, 0.6);
+}
+
+.open-btn:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.open-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    filter: grayscale(0.5);
+}
+
+.balance {
+    font-size: 1.3rem;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 15px 25px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.balance span {
+    color: #ffd700;
+    font-weight: 700;
+}
+
+.inventory {
+    background: rgba(20, 20, 31, 0.6);
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.inventory h2 {
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+    color: #ccc;
+}
+
+.inventory-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: 10px;
+    min-height: 80px;
+}
+
+.inv-item {
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    border: 2px solid currentColor;
+    animation: popIn 0.4s ease;
+}
+
+.inv-item .item-icon {
+    font-size: 2rem;
+}
+
+.inv-item .item-name {
+    font-size: 0.7rem;
+    margin-top: 4px;
+}
+
+@keyframes popIn {
+    from { transform: scale(0); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
