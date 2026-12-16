@@ -99,6 +99,7 @@ h1 {
 .rarity-legendary { background: rgba(211, 44, 230, 0.15); color: #d32ce6; }
 .rarity-mythical  { background: rgba(235, 75, 75, 0.15); color: #eb4b4b; }
 .rarity-gold      { background: rgba(255, 215, 0, 0.15); color: #ffd700; }
+.rarity-cold      { background: rgba(173, 216, 230, 0.15); color: #add8e6; }
 
 .pointer {
     position: absolute;
