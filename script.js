@@ -1,7 +1,7 @@
 // === Все возможные предметы с редкостями и шансами ===
 const ITEMS = [
     // редкость, иконка, название, цена, шанс
-    { rarity: 'common',    icon: '🍂', name: 'Мусор',          price: 10,   chance: 22 },
+    { rarity: 'common',    icon: '🍂', name: 'Мусор',          price: 10,   chance: 20 },
     { rarity: 'common',    icon: '🖇️', name: 'Скрап',         price: 15,   chance: 20 },
     { rarity: 'uncommon',  icon: '⚒️', name: 'Инструмент',        price: 50,   chance: 15 },
     { rarity: 'uncommon',  icon: '⚔️', name: 'Меч',           price: 80,   chance: 12 },
@@ -12,6 +12,7 @@ const ITEMS = [
     { rarity: 'legendary', icon: '🔫', name: 'Калаш',        price: 2000, chance: 2.7 },
     { rarity: 'mythical',  icon: '🪨', name: 'Сера',        price: 5000, chance: 1.25 },
     { rarity: 'gold',      icon: '💎', name: 'МВК', price: 10000, chance: 1.05 },
+    { rarity: 'cold', icon: '❄️', name: 'снежный ком', price: 15000, chance: 2}
 ];
 
 const CASE_PRICE = 50;
@@ -25,7 +26,7 @@ const openBtn = document.getElementById('openBtn');
 const balanceEl = document.getElementById('balance');
 const inventoryEl = document.getElementById('inventory');
 
-let balance = 1000;
+let balance = 1500;
 let isSpinning = false;
 
 // === Взвешенный выбор предмета по шансам ===
