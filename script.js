@@ -1,16 +1,16 @@
 // === Все возможные предметы с редкостями и шансами ===
 const ITEMS = [
     // редкость, иконка, название, цена, шанс
-    { rarity: 'common',    icon: '🍂', name: 'Мусор',          price: 10,   chance: 30 },
-    { rarity: 'common',    icon: '🖇️', name: 'Скрап',         price: 15,   chance: 25 },
+    { rarity: 'common',    icon: '🍂', name: 'Мусор',          price: 10,   chance: 23 },
+    { rarity: 'common',    icon: '🖇️', name: 'Скрап',         price: 15,   chance: 20 },
     { rarity: 'uncommon',  icon: '⚒️', name: 'Инструмент',        price: 50,   chance: 15 },
     { rarity: 'uncommon',  icon: '⚔️', name: 'Меч',           price: 80,   chance: 12 },
     { rarity: 'rare',      icon: '🏹', name: 'Лук',           price: 150,  chance: 8 },
-    { rarity: 'rare',      icon: '🔫', name: 'Пистолет',           price: 200,  chance: 5 },
-    { rarity: 'epic',      icon: '🔫', name: 'Пэшка',         price: 500,  chance: 2.5 },
-    { rarity: 'epic',      icon: '🏗️', name: 'Турель',      price: 700,  chance: 1.5 },
-    { rarity: 'legendary', icon: '🔫', name: 'Калаш',        price: 2000, chance: 0.7 },
-    { rarity: 'mythical',  icon: '🪨', name: 'Сера',        price: 5000, chance: 0.25 },
+    { rarity: 'rare',      icon: '🔫', name: 'Пистолет',           price: 200,  chance: 5.5 },
+    { rarity: 'epic',      icon: '🔫', name: 'Пэшка',         price: 500,  chance: 5 },
+    { rarity: 'epic',      icon: '🏗️', name: 'Турель',      price: 700,  chance: 4.5 },
+    { rarity: 'legendary', icon: '🔫', name: 'Калаш',        price: 2000, chance: 2.7 },
+    { rarity: 'mythical',  icon: '🪨', name: 'Сера',        price: 5000, chance: 1.25 },
     { rarity: 'gold',      icon: '💎', name: 'МВК', price: 10000, chance: 0.05 },
 ];
 
