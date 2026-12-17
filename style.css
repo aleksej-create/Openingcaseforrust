@@ -6,7 +6,7 @@
 }
 
 body {
-    background: linear-gradient(135deg, #1e1e2f 0%, #2a2a40 100%);
+    background: linear-gradient(135deg, #aab5ff 0%, #2a2a40 100%);
     min-height: 100vh;
     color: #fff;
     padding: 30px 20px;
@@ -23,7 +23,7 @@ h1 {
     text-align: center;
     margin-bottom: 30px;
     font-size: 2.5rem;
-    background: linear-gradient(90deg, #ff6b6b, #feca57, #48dbfb);
+    background: linear-gradient(90deg, #5558ff, #5558ff, #bfbfff);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
